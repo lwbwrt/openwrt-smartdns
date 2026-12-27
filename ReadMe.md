@@ -1,7 +1,7 @@
 # openwrt-smartdns
 
 此仓库为smartdns独立仓库，为单独编译使用，可配合luci-app-smartdns一起使用。  
-luci界面：[luci-app-smartdns](https://github.com/pymumu/luci-app-smartdns)
+luci界面：[luci-app-smartdns](https://github.com/smartdns/luci-app-smartdns)
 
 ## 使用方式
 

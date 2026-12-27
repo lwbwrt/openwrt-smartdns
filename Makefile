@@ -45,7 +45,7 @@ define Package/smartdns/default
   SECTION:=net
   CATEGORY:=Network
   SUBMENU:=IP Addresses and Names
-  URL:=https://www.github.com/pymumu/smartdns/
+  URL:=https://www.github.com/smartdns/smartdns/
 endef
 
 define Package/smartdns
